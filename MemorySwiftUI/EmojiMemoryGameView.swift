@@ -1,5 +1,5 @@
 //
-//  ContentView.swift
+//  EmojiMemoryGameView.swift
 //  Memorize
 //
 //  Created by Mateusz on 15/06/2026.
@@ -7,13 +7,15 @@
 
 import SwiftUI
 
-struct ContentView: View {
-    var viewModel: EmojiMemoryGame
+struct EmojiMemoryGameView: View {
+    @ObservedObject var viewModel: EmojiMemoryGame
     
     var body: some View {
         HStack {
             ForEach(viewModel.cards) { card in
-                CardView(card:card)
+                CardView(card:card).onTapGesture {
+                    self.viewModel.choose(card: card)
+                }
             }
             .padding(1)
             .foregroundStyle(Color.orange)
@@ -42,5 +44,5 @@ struct CardView: View {
 }
 
 #Preview {
-    ContentView(viewModel: EmojiMemoryGame())
+    EmojiMemoryGameView(viewModel: EmojiMemoryGame())
 }

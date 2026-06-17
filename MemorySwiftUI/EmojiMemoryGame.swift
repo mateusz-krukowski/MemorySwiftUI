@@ -6,10 +6,12 @@
 //
 
 import SwiftUI
+import Combine // where ObservableObjects dwell
 
+// ViewModel is a ObservableObject
 
-class EmojiMemoryGame {
-    private var model: MemoryGame<String> = createMemoryGame()
+class EmojiMemoryGame: ObservableObject { //needs to be @ObservedObject when instanciated!!!
+    @Published private var model: MemoryGame<String> = createMemoryGame()
     
     static func createMemoryGame() -> MemoryGame<String> {
         let emojis: Array<String> = ["👻", "😬", "💀"]
@@ -25,6 +27,7 @@ class EmojiMemoryGame {
     
     // MARK: - Intent(s)
     func choose(card: MemoryGame<String>.Card){
+        //objectWillChange.send() // don't have to use it because @Published does it under the hood!!!
         model.choose(card: card)
     }
 }
