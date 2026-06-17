@@ -8,20 +8,30 @@
 
 /* Begin PBXBuildFile section */
 		612E41232FE20CA5004AB2D7 /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = 612E411E2FE20CA5004AB2D7 /* README.md */; };
+		61A37D1D2FE34D15005D2434 /* Array+Identifiable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D142FE34D15005D2434 /* Array+Identifiable.swift */; };
+		61A37D1E2FE34D15005D2434 /* EmojiMemoryGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D162FE34D15005D2434 /* EmojiMemoryGame.swift */; };
+		61A37D1F2FE34D15005D2434 /* EmojiMemoryGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D172FE34D15005D2434 /* EmojiMemoryGameView.swift */; };
+		61A37D202FE34D15005D2434 /* Grid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D182FE34D15005D2434 /* Grid.swift */; };
+		61A37D212FE34D15005D2434 /* GridLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D192FE34D15005D2434 /* GridLayout.swift */; };
+		61A37D222FE34D15005D2434 /* Memorize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D1A2FE34D15005D2434 /* Memorize.swift */; };
+		61A37D232FE34D15005D2434 /* MemoryGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D1B2FE34D15005D2434 /* MemoryGame.swift */; };
+		61A37D242FE34D15005D2434 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 61A37D152FE34D15005D2434 /* Assets.xcassets */; };
+		61A37D262FE35A27005D2434 /* Array+Only.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D252FE35A27005D2434 /* Array+Only.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		612E411E2FE20CA5004AB2D7 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		613BB0782FDF789800FBFD6C /* MemorySwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MemorySwiftUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		61A37D142FE34D15005D2434 /* Array+Identifiable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Array+Identifiable.swift"; sourceTree = "<group>"; };
+		61A37D152FE34D15005D2434 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		61A37D162FE34D15005D2434 /* EmojiMemoryGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiMemoryGame.swift; sourceTree = "<group>"; };
+		61A37D172FE34D15005D2434 /* EmojiMemoryGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiMemoryGameView.swift; sourceTree = "<group>"; };
+		61A37D182FE34D15005D2434 /* Grid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Grid.swift; sourceTree = "<group>"; };
+		61A37D192FE34D15005D2434 /* GridLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridLayout.swift; sourceTree = "<group>"; };
+		61A37D1A2FE34D15005D2434 /* Memorize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Memorize.swift; sourceTree = "<group>"; };
+		61A37D1B2FE34D15005D2434 /* MemoryGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryGame.swift; sourceTree = "<group>"; };
+		61A37D252FE35A27005D2434 /* Array+Only.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Array+Only.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		613BB07A2FDF789800FBFD6C /* MemorySwiftUI */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MemorySwiftUI;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		613BB0752FDF789800FBFD6C /* Frameworks */ = {
@@ -38,7 +48,7 @@
 			isa = PBXGroup;
 			children = (
 				612E411E2FE20CA5004AB2D7 /* README.md */,
-				613BB07A2FDF789800FBFD6C /* MemorySwiftUI */,
+				61A37D1C2FE34D15005D2434 /* MemorySwiftUI */,
 				613BB0792FDF789800FBFD6C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -49,6 +59,22 @@
 				613BB0782FDF789800FBFD6C /* MemorySwiftUI.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		61A37D1C2FE34D15005D2434 /* MemorySwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				61A37D152FE34D15005D2434 /* Assets.xcassets */,
+				61A37D142FE34D15005D2434 /* Array+Identifiable.swift */,
+				61A37D252FE35A27005D2434 /* Array+Only.swift */,
+				61A37D162FE34D15005D2434 /* EmojiMemoryGame.swift */,
+				61A37D172FE34D15005D2434 /* EmojiMemoryGameView.swift */,
+				61A37D182FE34D15005D2434 /* Grid.swift */,
+				61A37D192FE34D15005D2434 /* GridLayout.swift */,
+				61A37D1A2FE34D15005D2434 /* Memorize.swift */,
+				61A37D1B2FE34D15005D2434 /* MemoryGame.swift */,
+			);
+			path = MemorySwiftUI;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,9 +91,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				613BB07A2FDF789800FBFD6C /* MemorySwiftUI */,
 			);
 			name = MemorySwiftUI;
 			packageProductDependencies = (
@@ -115,6 +138,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				61A37D242FE34D15005D2434 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -126,6 +150,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				612E41232FE20CA5004AB2D7 /* README.md in Sources */,
+				61A37D1D2FE34D15005D2434 /* Array+Identifiable.swift in Sources */,
+				61A37D1E2FE34D15005D2434 /* EmojiMemoryGame.swift in Sources */,
+				61A37D262FE35A27005D2434 /* Array+Only.swift in Sources */,
+				61A37D1F2FE34D15005D2434 /* EmojiMemoryGameView.swift in Sources */,
+				61A37D202FE34D15005D2434 /* Grid.swift in Sources */,
+				61A37D212FE34D15005D2434 /* GridLayout.swift in Sources */,
+				61A37D222FE34D15005D2434 /* Memorize.swift in Sources */,
+				61A37D232FE34D15005D2434 /* MemoryGame.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
