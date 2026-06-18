@@ -17,6 +17,7 @@
 		61A37D232FE34D15005D2434 /* MemoryGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D1B2FE34D15005D2434 /* MemoryGame.swift */; };
 		61A37D242FE34D15005D2434 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 61A37D152FE34D15005D2434 /* Assets.xcassets */; };
 		61A37D262FE35A27005D2434 /* Array+Only.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D252FE35A27005D2434 /* Array+Only.swift */; };
+		61A37D282FE40FBC005D2434 /* Pie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A37D272FE40FBC005D2434 /* Pie.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +32,7 @@
 		61A37D1A2FE34D15005D2434 /* Memorize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Memorize.swift; sourceTree = "<group>"; };
 		61A37D1B2FE34D15005D2434 /* MemoryGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryGame.swift; sourceTree = "<group>"; };
 		61A37D252FE35A27005D2434 /* Array+Only.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Array+Only.swift"; sourceTree = "<group>"; };
+		61A37D272FE40FBC005D2434 /* Pie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pie.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -69,6 +71,7 @@
 				61A37D252FE35A27005D2434 /* Array+Only.swift */,
 				61A37D162FE34D15005D2434 /* EmojiMemoryGame.swift */,
 				61A37D172FE34D15005D2434 /* EmojiMemoryGameView.swift */,
+				61A37D272FE40FBC005D2434 /* Pie.swift */,
 				61A37D182FE34D15005D2434 /* Grid.swift */,
 				61A37D192FE34D15005D2434 /* GridLayout.swift */,
 				61A37D1A2FE34D15005D2434 /* Memorize.swift */,
@@ -149,6 +152,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				61A37D282FE40FBC005D2434 /* Pie.swift in Sources */,
 				612E41232FE20CA5004AB2D7 /* README.md in Sources */,
 				61A37D1D2FE34D15005D2434 /* Array+Identifiable.swift in Sources */,
 				61A37D1E2FE34D15005D2434 /* EmojiMemoryGame.swift in Sources */,
