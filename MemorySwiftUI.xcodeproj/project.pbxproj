@@ -74,11 +74,11 @@
 				61A37D162FE34D15005D2434 /* EmojiMemoryGame.swift */,
 				61A37D172FE34D15005D2434 /* EmojiMemoryGameView.swift */,
 				61A37D292FE41A61005D2434 /* Cardify.swift */,
-				61A37D272FE40FBC005D2434 /* Pie.swift */,
 				61A37D182FE34D15005D2434 /* Grid.swift */,
 				61A37D192FE34D15005D2434 /* GridLayout.swift */,
 				61A37D1A2FE34D15005D2434 /* Memorize.swift */,
 				61A37D1B2FE34D15005D2434 /* MemoryGame.swift */,
+				61A37D272FE40FBC005D2434 /* Pie.swift */,
 			);
 			path = MemorySwiftUI;
 			sourceTree = "<group>";

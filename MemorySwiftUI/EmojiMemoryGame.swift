@@ -30,4 +30,8 @@ class EmojiMemoryGame: ObservableObject { //needs to be @ObservedObject when ins
         //objectWillChange.send() // don't have to use it because @Published does it under the hood!!!
         model.choose(card: card)
     }
+    
+    func resetGame() {
+        model = EmojiMemoryGame.createMemoryGame()
+    }
 }
