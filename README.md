@@ -32,3 +32,4 @@ This repository contains **Application 1 of 2** from the course. The second appl
 
 This project was created for educational purposes while following the Stanford University CS193p (2020) course materials.
 
+The next projects from lectures 7 onwards are available here: https://github.com/mateusz-krukowski/EmojiArt
